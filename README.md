@@ -2,7 +2,7 @@
 A Spring Boot and PostgreSQL REST API that tracks aquariums and checks whether the animals in them are compatible.
 
 ## Current ERD Viewability
-https://lucid.app/lucidchart/c0b635ae-234a-4967-a704-cbecef3dd094/edit?viewport_loc=-1163%2C-3%2C2476%2C1309%2C0_0&invitationId=inv_d5cea946-52c4-40f8-9196-91637e77992e
+[Entity Relationship Diagram](https://lucid.app/lucidchart/c0b635ae-234a-4967-a704-cbecef3dd094/edit?viewport_loc=-1163%2C-3%2C2476%2C1309%2C0_0&invitationId=inv_d5cea946-52c4-40f8-9196-91637e77992e)
 
 ## Goal
 
