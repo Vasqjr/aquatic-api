@@ -1,44 +1,62 @@
 package com.aquatic_api.springboot.entity;
 import java.math.BigDecimal;
 
-import jakarta.persistence.*;
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 @Entity
 @Table(name="species")
 public class Species {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @Column(name="id")
     private Long id; 
 
+    @Column(name="common_name")
     private String commonName;
+
+    @Column(name="scientific_name")
     private String scientificName;
 
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false)
+    @Column(name="water_type")
     private WaterType waterType;
 
+    @Column(name="min_temp_f")
     private BigDecimal minTempF;
+    @Column(name="max_temp_f")
     private BigDecimal maxTempF;
 
+    @Column(name="min_ph")
     private BigDecimal minPh;
+
+    @Column(name="max_ph")
     private BigDecimal maxPh;
 
+    @Column(name="min_tank_gallons")
     private Integer minTankGallons;
     
+    @Column(name="adult_size_in")
     private BigDecimal adultSizeIn;
 
     @Enumerated(EnumType.STRING)
-    @Column(nullable = false)
+    @Column(name="temperament")
     private Temperament temperament;
 
+    @Column(name="reef_safe")
     private Boolean reefSafe;
 
     public Species() {
 
     }
 
-    public Species(Long id, String commonName, String scientificName, WaterType waterType, BigDecimal minTempF, BigDecimal maxTempF, BigDecimal minPh, BigDecimal maxPh, Integer minTankGallons, BigDecimal adultSizeIn, Temperament temperament, Boolean reefSafe) {
-        this.id = id;
+    public Species(String commonName, String scientificName, WaterType waterType, BigDecimal minTempF, BigDecimal maxTempF, BigDecimal minPh, BigDecimal maxPh, Integer minTankGallons, BigDecimal adultSizeIn, Temperament temperament, Boolean reefSafe) {
         this.commonName = commonName;
         this.scientificName = scientificName;
         this.waterType = waterType;
@@ -54,10 +72,6 @@ public class Species {
 
     public Long getId() {
         return id;
-    }
-
-    public void setId(Long id) {
-        this.id = id;
     }
 
     public String getCommonName() {
